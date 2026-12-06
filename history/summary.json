@@ -286,10 +286,10 @@
     "url": "$SITE_NAS",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "nas",
-    "status": "up",
+    "status": "down",
     "uptime": "98.43%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "99.09%",
     "uptimeYear": "98.43%",
     "time": 180,
@@ -310,7 +310,8 @@
       "2026-10-17": 1440,
       "2026-10-22": 3,
       "2026-10-21": 394,
-      "2026-11-11": 397
+      "2026-11-11": 397,
+      "2026-12-06": 1
     }
   },
   {
@@ -319,11 +320,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "backup",
     "status": "up",
-    "uptime": "90.05%",
+    "uptime": "90.07%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "44.30%",
-    "uptimeYear": "90.05%",
+    "uptimeMonth": "45.98%",
+    "uptimeYear": "90.07%",
     "time": 337,
     "timeDay": 20,
     "timeWeek": 17,
